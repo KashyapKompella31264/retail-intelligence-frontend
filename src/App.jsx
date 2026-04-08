@@ -1,21 +1,23 @@
-import Chat from "./components/Chat";
+import React from "react";
+import Chat from "./components/Chat"; // Ensure Chat.jsx is in the same folder
 
 function App() {
   return (
-    <div style={styles.app}>
+    <div style={appStyles.app}>
       <Chat />
     </div>
   );
 }
 
-const styles = {
+const appStyles = {
   app: {
-    minHeight: "100vh",
-    backgroundColor: "#0f172a", // dark blue
-    display: "flex",
-    justifyContent: "center",
-    alignItems: "center",
-    fontFamily: "Arial, sans-serif"
+    margin: 0,
+    padding: 0,
+    width: "100vw",
+    height: "100vh",
+    display: "block", 
+    overflow: "hidden",
+    backgroundColor: "#080b12" // Deep midnight to prevent white flashes
   }
 };
 

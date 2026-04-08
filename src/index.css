@@ -29,7 +29,18 @@
     font-size: 16px;
   }
 }
+/* src/index.css */
+* {
+  box-sizing: border-box;
+}
 
+html, body, #root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden;
+}
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;
